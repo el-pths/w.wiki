@@ -1,1 +1,1 @@
-[[На главную|Home]]
+[[На главную|Home]] &nbsp; --- &nbsp; [[Материалы|Recipes]] &nbsp; --- &nbsp; [[Проекты|Projects]] &nbsp; --- &nbsp; [[Участники|People]]
