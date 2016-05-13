@@ -1,5 +1,7 @@
 #Игорь Чабан
 
+![Игорь Чабан - аватар](https://github.com/el-pths/w/blob/master/faces/i-chaban.jpg)
+
 Учебный год - 2015/16
 
 Проекты:
