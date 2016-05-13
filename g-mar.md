@@ -1,6 +1,7 @@
 #Георгий Марчий
 
-![Георгий Марчий - аватар](http://s32.postimg.org/adsiii2cl/g_mar.jpg)
+![Георгий Марчий - с паяльником](https://github.com/el-pths/w/blob/master/faces/g-mar.jpg)
+![Георгий Марчий - в лесу](http://s32.postimg.org/adsiii2cl/g_mar.jpg)
 
 Учебный год - 2015/16
 
