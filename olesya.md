@@ -2,7 +2,6 @@
 
 ![Олеся Кушнарева - аватар](https://github.com/el-pths/w/blob/master/faces/olesya-2.jpg)
 ![Олеся Кушнарева - аватар](https://github.com/el-pths/w/blob/master/faces/olesya-3.jpg)
-![Олеся Кушнарева - аватар](https://github.com/el-pths/w/blob/master/faces/olesya-1.jpg)
 
 Учебный год - 2015/16
 
