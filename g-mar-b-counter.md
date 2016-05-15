@@ -5,3 +5,7 @@
 Печатная плата модуля:
 
 ![Печатная плата двоичного счетчика на К155ТМ2](http://s32.postimg.org/uxpit62ed/binary_counter_6_pcb.png)
+
+В собранном виде:
+
+![двоичный счетчик на К155ТМ2, 6 разрядов](https://github.com/el-pths/w/blob/master/boards/2016/g-mar-counter.jpg)
