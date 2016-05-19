@@ -1,5 +1,7 @@
 #Валерий Зуев
 
+![Валерий Зуев - аватар](https://github.com/el-pths/w/blob/master/faces/v-zuev.jpg)
+
 Учебный год - 2015/16
 
 Проекты:
