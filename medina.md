@@ -1,5 +1,7 @@
 #Медина Биджиева
 
+![Медина Биджиева - аватар](https://github.com/el-pths/w/blob/master/faces/medina.jpg)
+
 Учебный год - 2015/16
 
 Проекты:
