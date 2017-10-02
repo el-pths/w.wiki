@@ -6,7 +6,7 @@
 | [[Диоды|Diodes]] | [[Мультивибратор|Multivibrator]] | [[RS-триггер|rs-flip-flop]] | [[Основные Законы|laws]] |
 | [[Конденсаторы|Capacitors]] | [[Микросхема 555|timer-ne555]] | [[D-триггер|d-flip-flop]] | [[Демо-модули v1.0|modules-1.0]] |
 | [[Биполярные Транзисторы|bjt]] | [[Операционные усилители|opamp]] | [[Двоичный счетчик|binary-counter]] | [[Ардуино|arduino-start]] |
-| |  | | [[Печатные Платы|pcb-preparation]] |
+| | [[Диодный мост|diode-bridge]] | | [[Печатные Платы|pcb-preparation]] |
 
 ###Анонсы
 
