@@ -20,7 +20,9 @@
 
 **Контроллеры**
 
-Ардуино: [[Начало|arduino-start]], [[Измерение с АЦП|arduino-adc]], [[Прием по UART|arduino-receive]], [[Таймеры|arduino-timer]]
+Arduino: [[Начало|arduino-start]], [[Измерение с АЦП|arduino-adc]], [[Прием по UART|arduino-receive]], [[Таймеры|arduino-timer]]
+
+Miskatino: [[Начало работы|miskatino-start]], [[выражения|miskatino-expressions]], _[[ввод данных|miskatino-input]]_
 
 **Разное**
 
