@@ -22,7 +22,7 @@
 
 Arduino: [[Начало|arduino-start]], [[Измерение с АЦП|arduino-adc]], [[Прием по UART|arduino-receive]], [[Таймеры|arduino-timer]]
 
-Miskatino: [[Начало работы|miskatino-start]], [[выражения|miskatino-expressions]], _[[ввод данных|miskatino-input]]_
+Miskatino: [[Начало работы|miskatino-start]], [[выражения|miskatino-expressions]], [[ввод данных|miskatino-input]]
 
 **Разное**
 
