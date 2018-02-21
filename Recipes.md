@@ -24,6 +24,8 @@ Arduino: [[Начало|arduino-start]], [[Измерение с АЦП|arduino-
 
 Miskatino: [[Начало работы|miskatino-start]], [[выражения|miskatino-expressions]], [[ввод данных|miskatino-input]]
 
+Общее: [[Логические входы|mcu-logic-input]]
+
 **Разное**
 
 [[Демо-модули v1.0|modules-1.0]], [[Практическая работа: Ночник|night-lantern]]
