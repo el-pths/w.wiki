@@ -24,7 +24,7 @@ Arduino: [[Начало|arduino-start]], [[Измерение с АЦП|arduino-
 
 Miskatino: [[Начало работы|miskatino-start]], [[выражения|miskatino-expressions]], [[ввод данных|miskatino-input]]
 
-Общее: [[Логические входы|mcu-logic-input]]
+Общее: [[Логические входы|mcu-logic-input]], [[Управление двухколесным роботом|two-wheels-control]]
 
 **Разное**
 
