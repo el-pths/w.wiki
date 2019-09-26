@@ -11,7 +11,7 @@
 
 Мальчик Вася пошел в магазин и купил 1 метр светодиодной ленты. Вот такую:
 
-![светодиодная лента](https://s10.postimg.org/k70za300p/image.jpg)
+![светодиодная лента](https://raw.githubusercontent.com/el-pths/w/master/led-strips.jpg)
 
 Ему продали эту ленту и сообщили следующее:
 
