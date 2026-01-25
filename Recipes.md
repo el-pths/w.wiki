@@ -26,7 +26,8 @@ Miskatino: [[Начало работы|miskatino-start]], [[выражения|m
 
 Общее: [[Логические входы|mcu-logic-input]], [[Управление двухколесным роботом|two-wheels-control]], [[Протоколы UART и RS-232|UART-and-RS-232]]
 
-AVR: [[Начало, мигание светодиодом|AVR-blinking]] | [[Управление выводами|AVR-pins]]
+AVR: [[Начало, мигание светодиодом|AVR-blinking]], [[Управление выводами|AVR-pins]]  
+AVR-tutor: [[Регистры и Команды|AVR-tutor]], [[Управляющие ячейки|AVR-tutor-2]], [[Реальная Мигалка|AVR-tutor-blinker]]
 
 **Разное**
 
